@@ -2,7 +2,7 @@
 
 `Bachelor of Computer Science`
 
-- I like coding and reading books
+I like coding and reading books
 
 ### Languages and Tools
 ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
